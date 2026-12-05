@@ -1,2 +1,1 @@
-# jackson-career
-Jackson McGowan career / work journey site
+Jackson McGowan career site.
